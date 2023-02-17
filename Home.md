@@ -1,21 +1,21 @@
 # Members
-Pau Blanco Valle
+> Pau Blanco Valle
 * Role:
 * Github: [PauloWhite2004](https://github.com/PauloWhite2004)
 
-Carlos González Subiron
+> Carlos González Subiron
 * Role:
 * Github: [gosu00](https://github.com/gosu00)
 
-Sergio Fernández Contreras
+> Sergio Fernández Contreras
 * Role:
 * Github: [Serfercont](https://github.com/Serfercont)
 
-Guillem Alqueza Mayench
+> Guillem Alqueza Mayench
 * Role:
 * Github: [guillemalqueza](https://github.com/guillemalqueza)
 
-Rodrigo Álvarez Moizé
+> Rodrigo Álvarez Moizé
 * Role:
 * Github: [Rodrigomoize](https://github.com/Rodrigomoize)
 
