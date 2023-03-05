@@ -12,11 +12,11 @@ to fight with the enemies through different levels and save all the hostages usi
 
 <table>
     <tr>
-        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/pau.png" width="300" height="200"></th>
-        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/carlos.png" width="300" height="200"></th>
-        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/guillem.png" width="300" height="200"></th>
-        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/sergio.png" width="300" height="200"></th>
-        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/rodrigo.png" width="300" height="200"></th>
+        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/pau.png" width="350" height="200"></th>
+        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/carlos.png" width="350" height="200"></th>
+        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/guillem.png" width="350" height="200"></th>
+        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/sergio.png" width="350" height="200"></th>
+        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/rodrigo.png" width="350" height="200"></th>
     <tr>
         <td>
             Pau Blanco Valle
@@ -50,37 +50,37 @@ to fight with the enemies through different levels and save all the hostages usi
 # Index
 
 [1. General Analysis](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis)
-* [Contents]()
-* [Genre]()
-* [Similar games]()
-* [Technical Profile]()
-* [History of the game]()
+* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#contents)
+* [Genre](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#genre)
+* [Similar games](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#similar-games)
+* [Technical Profile](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#technical-profile)
+* [History of the game](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#history-of-the-game)
 
 
 [2. Design](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design)
-* [Contents]()
-* [Narrative structure]()
-* [Analysis of each level]()
-* [Gameplay]()
-* [Controls]()
+* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#contents)
+* [Narrative structure](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#narrative-structure)
+* [Level Analysis](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#level-analysis)
+* [Gameplay](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#gameplay)
+* [Controls](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#controls)
 
 
 [3. UI](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI)
-* [Contents]()
-* [Workflow of menus]()
-* [HUD analysis]()
-* [UI elements]()
+* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#contents)
+* [Workflow of menus](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#workflow-of-menus)
+* [HUD analysis](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#hud-analysis)
+* [UI elements](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#ui-elements)
 
 
 [4. Audio](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio)
-* [Contents]()
-* [Audio files]()
-* [Music]()
-* [Audio]()
+* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#contents)
+* [Audio files](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#music)
+* [Music](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#music)
+* [Audio](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#fx)
 
 
 [5. Art](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art)
-* [Contents]()
-* [Mood analysis]()
-* [Sprites]()
-* [Level art]()
+* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#contents)
+* [Mood analysis](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#mood-analysis)
+* [Sprites](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#sprites)
+* [Level art](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#level-art)
