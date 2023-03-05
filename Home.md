@@ -10,13 +10,13 @@ to fight with the enemies through different levels and save all the hostages usi
 
 # Members
 
-<table width = "80">
+<table>
     <tr>
-        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/pau.png" width="200" height="250"></th>
-        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/carlos.png" width="200" height="250"></th>
-        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/guillem.png" width="200" height="250"></th>
-        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/sergio.png" width="200" height="250"></th>
-        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/rodrigo.png" width="200" height="250"></th>
+        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/pau.png" width="300" height="200"></th>
+        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/carlos.png" width="300" height="200"></th>
+        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/guillem.png" width="300" height="200"></th>
+        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/sergio.png" width="300" height="200"></th>
+        <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/rodrigo.png" width="300" height="200"></th>
     <tr>
         <td>
             Pau Blanco Valle
