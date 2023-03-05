@@ -10,7 +10,7 @@ to fight with the enemies through different levels and save all the hostages usi
 
 # Members
 
-<table>
+<table width = "80">
     <tr>
         <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/pau.png" width="200" height="250"></th>
         <th><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/carlos.png" width="200" height="250"></th>
@@ -41,9 +41,11 @@ to fight with the enemies through different levels and save all the hostages usi
         <td>
             Rodrigo Álvarez Moizé
             <br>Github: <a href="https://github.com/Rodrigomoize">Rodrigomoize</a>
-            <br>Role: Design</div>
+            <br>Role: QA</div>
         </td>
 </table>
+
+<br><div align='center'><img src="https://github.com/Festuk-Games/Shinobi/blob/main/wiki/images/Home/image46.png" width="500" height="500"></div>
 
 # Index
 
