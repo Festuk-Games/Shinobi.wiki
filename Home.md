@@ -84,3 +84,6 @@ to fight with the enemies through different levels and save all the hostages usi
 * [Mood analysis](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#mood-analysis)
 * [Sprites](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#sprites)
 * [Level art](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#level-art)
+
+
+[6. References](https://github.com/Festuk-Games/Shinobi/wiki/6.-References)
